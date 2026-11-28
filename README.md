@@ -10,7 +10,4 @@ Incluye:
 
 Las fotos son recuadros de ejemplo y se reemplazan con las del salón.
 
-## Ver la página
 
-La página es un solo archivo: `index.html`. Se puede abrir con doble clic, o verla publicada con GitHub Pages
-(Settings → Pages → Branch: main, carpeta /root).
